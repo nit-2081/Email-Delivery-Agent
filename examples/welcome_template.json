@@ -1,0 +1,5 @@
+{
+  "subject": "Welcome to {{ company }}, {{ name }}!",
+  "body": "Hi {{ name }}, welcome to {{ company }}! Your username is {{ username }}.",
+  "html_body": "templates/welcome.html"
+}

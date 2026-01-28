@@ -1,0 +1,4 @@
+email,name,company,username,login_url
+john@example.com,John Doe,TechCorp,johndoe123,https://techcorp.com/login
+jane@example.com,Jane Smith,InnovateInc,jsmith456,https://innovate.com/login
+bob@example.com,Bob Wilson,StartupXYZ,bwilson789,https://startupxyz.com/login
